@@ -1,0 +1,95 @@
+{
+  "timestamp": "20261124_112141",
+  "pipeline_status": "RUNNING",
+  "errors": [],
+  "inputs": {
+    "crop": "Tomato",
+    "image_path": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpyts8q2kd.JPG",
+    "temperature_celsius": 22.0,
+    "rainfall_mm": 16.0,
+    "weather_condition": "Rainy",
+    "soil_type": "Loam",
+    "days_to_harvest": 45,
+    "baseline_yield": 6.8
+  },
+  "env_context": {
+    "crop": "Tomato",
+    "temperature_celsius": 22.0,
+    "rainfall_mm": 16.0,
+    "weather_condition": "Rainy",
+    "soil_type": "Loam",
+    "days_to_harvest": 45,
+    "baseline_yield_t_ha": 6.8,
+    "validated": true
+  },
+  "disease_result": {
+    "status": "success",
+    "timestamp": "2026-11-24 11:21:37",
+    "image": "tmpyts8q2kd.JPG",
+    "class_name": "Tomato_Spider_mites_Two_spotted_spider_mite",
+    "plant": "Tomato",
+    "condition": "Spider mites Two spotted spider mite",
+    "health_status": "Diseased",
+    "confidence_pct": 99.87,
+    "is_healthy": false,
+    "top_predictions": [
+      {
+        "class": "Tomato_Spider_mites_Two_spotted_spider_mite",
+        "confidence_pct": 99.87
+      },
+      {
+        "class": "Tomato__Tomato_YellowLeaf__Curl_Virus",
+        "confidence_pct": 0.13
+      },
+      {
+        "class": "Tomato__Target_Spot",
+        "confidence_pct": 0.0
+      }
+    ]
+  },
+  "yield_context": {
+    "predicted_yield_tons_per_ha": 2.2149,
+    "baseline_yield_tons_per_ha": 6.8,
+    "yield_loss_risk_pct": 67.43,
+    "r2_score": 0.9099,
+    "rmse": 0.5097,
+    "mae": 0.4065
+  },
+  "treatment_prescription": {
+    "status": "success",
+    "timestamp": "2026-11-24 11:21:41",
+    "crop": "Tomato",
+    "diagnosis": {
+      "condition": "Spider mites Two spotted spider mite",
+      "class_name": "Tomato_Spider_mites_Two_spotted_spider_mite",
+      "health_status": "Diseased",
+      "pathogen_type": "Pest_Mite",
+      "disease_severity": "Moderate",
+      "diagnosis_confidence_pct": 99.87
+    },
+    "yield_impact": {
+      "baseline_yield_tons_per_ha": 2.2149,
+      "estimated_yield_loss_pct": 67.43,
+      "economic_urgency": "High"
+    },
+    "recommendation": {
+      "treatment_category": "Acaricide_Miticide",
+      "decision_tree_confidence_pct": 100.0,
+      "active_substance": "Abamectin (1.8% EC) / Spiromesifen",
+      "product_example": "Vertimec / Oberon",
+      "recommended_dosage": "0.5 - 0.75 L/ha",
+      "application_method": "Under-leaf targeted mist spray",
+      "pre_harvest_interval_days": 3,
+      "agronomic_instructions": "Selective miticide with translaminar activity controlling two-spotted spider mites and russet mites."
+    },
+    "environmental_advisory": {
+      "can_spray_now": false,
+      "status": "Postponed_Weather_Advisory",
+      "advisory": "APPLICATION POSTPONED: Rain wash-off risk: Rainfall is 16.0 mm (max safe: 10.0 mm) or weather is 'Rainy'. Foliar chemical will wash off before absorption.",
+      "temperature_celsius": 22.0,
+      "rainfall_mm": 16.0,
+      "weather_condition": "Rainy"
+    }
+  },
+  "llm_summary": "═══════════════════════════════════════\n   DM_projet — Agronomic Report\n═══════════════════════════════════════\nCrop          : Tomato\n\n── Disease Assessment ──────────────────\n  Plant       : Tomato\n  Condition   : Spider mites Two spotted spider mite\n  Status      : Diseased\n  Confidence  : 99.87 %\n\n── Yield Forecast ──────────────────────\n  Predicted   : 2.2149 t/ha\n  Loss risk   : 67.43 %\n\n── Treatment Plan ──────────────────────\n  Action      : Acaricide_Miticide\n  Spray status: Postponed_Weather_Advisory\n  Substance   : Abamectin (1.8% EC) / Spiromesifen\n═══════════════════════════════════════\n(LLM summary unavailable — set GOOGLE_API_KEY for natural-language report)"
+}

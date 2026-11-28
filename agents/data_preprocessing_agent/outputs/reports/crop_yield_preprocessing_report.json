@@ -1,0 +1,31 @@
+{
+    "agent": "data_preprocessing_agent",
+    "pipeline": "tabular_crop_yield",
+    "source_dataset": "C:\\Users\\DELL\\OneDrive\\Desktop\\DM_PROJET V2\\datasets\\Crop_Yield\\crop_yield.csv",
+    "initial_rows": 999769,
+    "columns": [
+        "Region",
+        "Soil_Type",
+        "Crop",
+        "Rainfall_mm",
+        "Temperature_Celsius",
+        "Fertilizer_Used",
+        "Irrigation_Used",
+        "Weather_Condition",
+        "Days_to_Harvest",
+        "Yield_tons_per_hectare"
+    ],
+    "duplicates_removed": 0,
+    "train_rows": 699838,
+    "validation_rows": 149965,
+    "test_rows": 149966,
+    "saved_artifacts": {
+        "cleaned_csv": "C:\\Users\\DELL\\OneDrive\\Desktop\\DM_PROJET V2\\agents\\data_preprocessing_agent\\outputs\\cleaned_datasets\\Crop_Yield\\cleaned_crop_yield.csv",
+        "train_csv": "C:\\Users\\DELL\\OneDrive\\Desktop\\DM_PROJET V2\\agents\\data_preprocessing_agent\\outputs\\cleaned_datasets\\Crop_Yield\\train_crop_yield.csv",
+        "validation_csv": "C:\\Users\\DELL\\OneDrive\\Desktop\\DM_PROJET V2\\agents\\data_preprocessing_agent\\outputs\\cleaned_datasets\\Crop_Yield\\validation_crop_yield.csv",
+        "test_csv": "C:\\Users\\DELL\\OneDrive\\Desktop\\DM_PROJET V2\\agents\\data_preprocessing_agent\\outputs\\cleaned_datasets\\Crop_Yield\\test_crop_yield.csv",
+        "transformed_sample": "C:\\Users\\DELL\\OneDrive\\Desktop\\DM_PROJET V2\\agents\\data_preprocessing_agent\\outputs\\cleaned_datasets\\Crop_Yield\\transformed_features_sample.csv",
+        "preprocessor": "C:\\Users\\DELL\\OneDrive\\Desktop\\DM_PROJET V2\\agents\\data_preprocessing_agent\\outputs\\metadata\\tabular_preprocessor.joblib",
+        "yield_agent_data": "C:\\Users\\DELL\\OneDrive\\Desktop\\DM_PROJET V2\\agents\\yield_agent\\data\\processed"
+    }
+}

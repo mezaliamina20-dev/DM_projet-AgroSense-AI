@@ -1,0 +1,95 @@
+{
+  "timestamp": "20261124_112545",
+  "pipeline_status": "RUNNING",
+  "errors": [],
+  "inputs": {
+    "crop": "Apple",
+    "image_path": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpekg3gjvq.JPG",
+    "temperature_celsius": 17.0,
+    "rainfall_mm": 30.0,
+    "weather_condition": "Rainy",
+    "soil_type": "Loam",
+    "days_to_harvest": 45,
+    "baseline_yield": 18.0
+  },
+  "env_context": {
+    "crop": "Apple",
+    "temperature_celsius": 17.0,
+    "rainfall_mm": 30.0,
+    "weather_condition": "Rainy",
+    "soil_type": "Loam",
+    "days_to_harvest": 45,
+    "baseline_yield_t_ha": 18.0,
+    "validated": true
+  },
+  "disease_result": {
+    "status": "success",
+    "timestamp": "2026-11-24 11:25:45",
+    "image": "tmpekg3gjvq.JPG",
+    "class_name": "Apple___Cedar_apple_rust",
+    "plant": "Apple",
+    "condition": "Cedar apple rust",
+    "health_status": "Diseased",
+    "confidence_pct": 100.0,
+    "is_healthy": false,
+    "top_predictions": [
+      {
+        "class": "Apple___Cedar_apple_rust",
+        "confidence_pct": 100.0
+      },
+      {
+        "class": "Apple___healthy",
+        "confidence_pct": 0.0
+      },
+      {
+        "class": "Tomato_Spider_mites_Two_spotted_spider_mite",
+        "confidence_pct": 0.0
+      }
+    ]
+  },
+  "yield_context": {
+    "predicted_yield_tons_per_ha": 2.2088,
+    "baseline_yield_tons_per_ha": 18.0,
+    "yield_loss_risk_pct": 87.73,
+    "r2_score": 0.9099,
+    "rmse": 0.5097,
+    "mae": 0.4065
+  },
+  "treatment_prescription": {
+    "status": "success",
+    "timestamp": "2026-11-24 11:25:45",
+    "crop": "Apple",
+    "diagnosis": {
+      "condition": "Cedar apple rust",
+      "class_name": "Apple___Cedar_apple_rust",
+      "health_status": "Diseased",
+      "pathogen_type": "Fungal",
+      "disease_severity": "Moderate",
+      "diagnosis_confidence_pct": 100.0
+    },
+    "yield_impact": {
+      "baseline_yield_tons_per_ha": 2.2088,
+      "estimated_yield_loss_pct": 87.73,
+      "economic_urgency": "High"
+    },
+    "recommendation": {
+      "treatment_category": "Chemical_Fungicide",
+      "decision_tree_confidence_pct": 100.0,
+      "active_substance": "Mancozeb (75% WP) or Chlorothalonil",
+      "product_example": "Dithane M-45 / Bravo 500",
+      "recommended_dosage": "2.0 - 2.5 kg/ha (diluted in 500 L water/ha)",
+      "application_method": "Foliar broadcast spray ensuring full canopy coverage",
+      "pre_harvest_interval_days": 7,
+      "agronomic_instructions": "Broad-spectrum protective contact fungicide targeting early/late blights, rusts, and fungal leaf spots."
+    },
+    "environmental_advisory": {
+      "can_spray_now": false,
+      "status": "Postponed_Weather_Advisory",
+      "advisory": "APPLICATION POSTPONED: Rain wash-off risk: Rainfall is 30.0 mm (max safe: 10.0 mm) or weather is 'Rainy'. Foliar chemical will wash off before absorption.",
+      "temperature_celsius": 17.0,
+      "rainfall_mm": 30.0,
+      "weather_condition": "Rainy"
+    }
+  },
+  "llm_summary": "═══════════════════════════════════════\n   DM_projet — Agronomic Report\n═══════════════════════════════════════\nCrop          : Apple\n\n── Disease Assessment ──────────────────\n  Plant       : Apple\n  Condition   : Cedar apple rust\n  Status      : Diseased\n  Confidence  : 100.0 %\n\n── Yield Forecast ──────────────────────\n  Predicted   : 2.2088 t/ha\n  Loss risk   : 87.73 %\n\n── Treatment Plan ──────────────────────\n  Action      : Chemical_Fungicide\n  Spray status: Postponed_Weather_Advisory\n  Substance   : Mancozeb (75% WP) or Chlorothalonil\n═══════════════════════════════════════\n(LLM summary unavailable — set GOOGLE_API_KEY for natural-language report)"
+}

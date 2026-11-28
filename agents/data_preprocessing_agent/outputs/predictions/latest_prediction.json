@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "timestamp": "2026-11-27 11:58:56",
+  "image": "tmpjktf00vt.png",
+  "class_name": "Peach___Bacterial_spot",
+  "plant": "Peach",
+  "condition": "Bacterial spot",
+  "health_status": "Diseased",
+  "confidence_pct": 99.98,
+  "is_healthy": false,
+  "top_predictions": [
+    {
+      "class": "Peach___Bacterial_spot",
+      "confidence_pct": 99.98
+    },
+    {
+      "class": "Pepper,_bell___Bacterial_spot",
+      "confidence_pct": 0.01
+    },
+    {
+      "class": "Tomato___Septoria_leaf_spot",
+      "confidence_pct": 0.01
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+    "status": "success",
+    "model": "CropYieldLSTM",
+    "dataset_source": {
+        "train": "C:\\Users\\DELL\\OneDrive\\Desktop\\DM_PROJET V2\\agents\\yield_agent\\data\\processed\\train_crop_yield.csv",
+        "validation": "C:\\Users\\DELL\\OneDrive\\Desktop\\DM_PROJET V2\\agents\\yield_agent\\data\\processed\\validation_crop_yield.csv",
+        "test": "C:\\Users\\DELL\\OneDrive\\Desktop\\DM_PROJET V2\\agents\\yield_agent\\data\\processed\\test_crop_yield.csv",
+        "preprocessor": "C:\\Users\\DELL\\OneDrive\\Desktop\\DM_PROJET V2\\agents\\data_preprocessing_agent\\outputs\\metadata\\tabular_preprocessor.joblib"
+    },
+    "dataset_splits": {
+        "train_rows": 699838,
+        "validation_rows": 149965,
+        "test_rows": 149966,
+        "total_rows": 999769,
+        "split_ratio": "70% Train / 15% Validation / 15% Test"
+    },
+    "training": {
+        "train_rows_used": 200000,
+        "validation_rows": 149965,
+        "test_rows": 149966,
+        "epochs": 20,
+        "batch_size": 2048,
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "num_layers": 2,
+        "best_val_loss": 0.2574,
+        "best_val_rmse": 0.5073
+    },
+    "metrics": {
+        "test_mse": 0.2586,
+        "test_rmse": 0.5085,
+        "test_mae": 0.4058,
+        "test_r2": 0.91
+    },
+    "artifacts": {
+        "model_weights": "C:\\Users\\DELL\\OneDrive\\Desktop\\DM_PROJET V2\\agents\\yield_agent\\model\\trained_model.pth",
+        "model_config": "C:\\Users\\DELL\\OneDrive\\Desktop\\DM_PROJET V2\\agents\\yield_agent\\model\\model_config.json"
+    }
+}

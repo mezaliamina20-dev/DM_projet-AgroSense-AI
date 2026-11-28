@@ -1,0 +1,9 @@
+{
+    "passed": false,
+    "checks": [
+        "All expected schema columns present",
+        "Rainfall_mm non-negative constraint satisfied",
+        "Days_to_Harvest positive constraint satisfied",
+        "Found negative Yield_tons_per_hectare"
+    ]
+}

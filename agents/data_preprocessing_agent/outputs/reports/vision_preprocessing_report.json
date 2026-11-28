@@ -1,0 +1,11 @@
+{
+    "status": "success",
+    "dataset": "PlantVillage",
+    "total_classes": 38,
+    "total_images": 54305,
+    "clean_images": 54305,
+    "train_images": 38013,
+    "validation_images": 8146,
+    "test_images": 8146,
+    "splits_csv": "C:\\Users\\DELL\\OneDrive\\Desktop\\DM_PROJET\\agents\\data_preprocessing_agent\\outputs\\cleaned_datasets\\PlantVillage"
+}

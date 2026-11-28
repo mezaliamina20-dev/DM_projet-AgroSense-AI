@@ -1,0 +1,95 @@
+{
+  "timestamp": "20261127_111649",
+  "pipeline_status": "RUNNING",
+  "errors": [],
+  "inputs": {
+    "crop": "Apple",
+    "image_path": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpshkubwpw.JPG",
+    "temperature_celsius": 17.0,
+    "rainfall_mm": 15.0,
+    "weather_condition": "Sunny",
+    "soil_type": "Loam",
+    "days_to_harvest": 45,
+    "baseline_yield": 18.0
+  },
+  "env_context": {
+    "crop": "Apple",
+    "temperature_celsius": 17.0,
+    "rainfall_mm": 15.0,
+    "weather_condition": "Sunny",
+    "soil_type": "Loam",
+    "days_to_harvest": 45,
+    "baseline_yield_t_ha": 18.0,
+    "validated": true
+  },
+  "disease_result": {
+    "status": "success",
+    "timestamp": "2026-11-27 11:16:37",
+    "image": "tmpshkubwpw.JPG",
+    "class_name": "Apple___Cedar_apple_rust",
+    "plant": "Apple",
+    "condition": "Cedar apple rust",
+    "health_status": "Diseased",
+    "confidence_pct": 94.7,
+    "is_healthy": false,
+    "top_predictions": [
+      {
+        "class": "Apple___Cedar_apple_rust",
+        "confidence_pct": 94.7
+      },
+      {
+        "class": "Tomato___Late_blight",
+        "confidence_pct": 1.5
+      },
+      {
+        "class": "Potato___Late_blight",
+        "confidence_pct": 1.25
+      }
+    ]
+  },
+  "yield_context": {
+    "predicted_yield_tons_per_ha": 1.965,
+    "baseline_yield_tons_per_ha": 18.0,
+    "yield_loss_risk_pct": 89.08,
+    "r2_score": 0.91,
+    "rmse": 0.5085,
+    "mae": 0.4058
+  },
+  "treatment_prescription": {
+    "status": "success",
+    "timestamp": "2026-11-27 11:16:38",
+    "crop": "Apple",
+    "diagnosis": {
+      "condition": "Cedar apple rust",
+      "class_name": "Apple___Cedar_apple_rust",
+      "health_status": "Diseased",
+      "pathogen_type": "Fungal",
+      "disease_severity": "Moderate",
+      "diagnosis_confidence_pct": 94.7
+    },
+    "yield_impact": {
+      "baseline_yield_tons_per_ha": 1.965,
+      "estimated_yield_loss_pct": 89.08,
+      "economic_urgency": "High"
+    },
+    "recommendation": {
+      "treatment_category": "Chemical_Fungicide",
+      "decision_tree_confidence_pct": 100.0,
+      "active_substance": "Mancozeb (75% WP) or Chlorothalonil",
+      "product_example": "Dithane M-45 / Bravo 500",
+      "recommended_dosage": "2.0 - 2.5 kg/ha (diluted in 500 L water/ha)",
+      "application_method": "Foliar broadcast spray ensuring full canopy coverage",
+      "pre_harvest_interval_days": 7,
+      "agronomic_instructions": "Broad-spectrum protective contact fungicide targeting early/late blights, rusts, and fungal leaf spots."
+    },
+    "environmental_advisory": {
+      "can_spray_now": false,
+      "status": "Postponed_Weather_Advisory",
+      "advisory": "APPLICATION POSTPONED: Rain wash-off risk: Rainfall is 15.0 mm (max safe: 10.0 mm) or weather is 'Sunny'. Foliar chemical will wash off before absorption.",
+      "temperature_celsius": 17.0,
+      "rainfall_mm": 15.0,
+      "weather_condition": "Sunny"
+    }
+  },
+  "llm_summary": "### 1. Situation Summary\nThe apple orchard has a high-confidence Cedar apple rust infection, driving a severe projected yield collapse to 1.965 tons/ha against the 18.0 tons/ha historical baseline (89.08% yield loss risk). With 45 days remaining until harvest, strategic intervention is critical to mitigate further loss.\n\n### 2. Cross-Model Validation\n- **Disease vs. Yield:** The severe 89.08% yield drop aligns with the CNN's diagnosis (94.7% confidence); rust causes extensive foliar damage and premature fruit drop.\n- **Treatment vs. Weather:** The Decision Tree correctly flags **Postponed_Weather_Advisory**. Current rainfall (15.0 mm) exceeds the 10.0 mm safe threshold, threatening fungicide wash-off before absorption.\n- **Biological Cross-Crop Risks:** Cedar apple rust requires alternate hosts (*Juniperus* species) to complete its lifecycle. Adjacent fields or windbreaks containing junipers pose a continuous re-infection risk to the orchard.\n\n### 3. Prioritized Farmer Actions\n1. **Hold Spray Application:** Delay applying Mancozeb (75% WP) or Chlorothalonil (2.0–2.5 kg/ha in 500 L water/ha) until rain stops and foliar wash-off risk subsides below 10.0 mm.\n2. **Disrupt Alternate Hosts:** Inspect neighboring borders for nearby cedar/juniper trees and remove fungal galls to break the disease cycle.\n3. **Track Pre-Harvest Interval (PHI):** Re-evaluate fungicide timing immediately once weather clears, ensuring application adheres strictly to the remaining 45-day pre-harvest window.\n\n### 4. Model Anomaly Check\nModel outputs are strongly aligned with high statistical confidence (Vision: 94.7%, Yield R²: 0.91). No anomalous conflicts detected."
+}

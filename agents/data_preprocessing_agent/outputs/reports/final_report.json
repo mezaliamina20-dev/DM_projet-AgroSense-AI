@@ -1,0 +1,26 @@
+{
+    "agent": "data_preprocessing_agent",
+    "dataset": "PlantVillage",
+    "status": "success",
+    "total_classes": 38,
+    "total_images": 54305,
+    "valid_images_before_duplicate_removal": 54305,
+    "corrupted_images": 0,
+    "exact_duplicates": 21,
+    "clean_images": 54284,
+    "train_images": 37998,
+    "validation_images": 8143,
+    "test_images": 8143,
+    "image_size": [
+        224,
+        224
+    ],
+    "batch_size": 32,
+    "imbalance_analysis": {
+        "imbalance_ratio": 36.23026315789474,
+        "coefficient_of_variation": 88.99009995981841,
+        "largest_class": "Orange___Haunglongbing_(Citrus_greening)",
+        "smallest_class": "Potato___healthy"
+    },
+    "output_path": "C:\\Users\\DELL\\OneDrive\\Desktop\\DM_PROJET V2\\agents\\data_preprocessing_agent\\outputs\\cleaned_datasets\\PlantVillage"
+}

@@ -1,0 +1,96 @@
+{
+  "timestamp": "20261128_140834",
+  "pipeline_status": "RUNNING",
+  "errors": [],
+  "inputs": {
+    "crop": "Tomato",
+    "image_path": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpx8miq5l7.png",
+    "temperature_celsius": 22.0,
+    "rainfall_mm": 16.0,
+    "weather_condition": "Sunny",
+    "soil_type": "Loam",
+    "days_to_harvest": 45,
+    "baseline_yield": 25.0
+  },
+  "env_context": {
+    "crop": "Tomato",
+    "temperature_celsius": 22.0,
+    "rainfall_mm": 16.0,
+    "weather_condition": "Sunny",
+    "soil_type": "Loam",
+    "days_to_harvest": 45,
+    "baseline_yield_t_ha": 25.0,
+    "validated": true
+  },
+  "disease_result": {
+    "status": "success",
+    "timestamp": "2026-11-28 14:08:18",
+    "image": "tmpx8miq5l7.png",
+    "class_name": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "plant": "Tomato",
+    "condition": "Spider mites Two-spotted spider mite",
+    "health_status": "Diseased",
+    "confidence_pct": 99.99,
+    "is_healthy": false,
+    "top_predictions": [
+      {
+        "class": "Tomato___Spider_mites Two-spotted_spider_mite",
+        "confidence_pct": 99.99
+      },
+      {
+        "class": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "confidence_pct": 0.01
+      },
+      {
+        "class": "Tomato___Tomato_mosaic_virus",
+        "confidence_pct": 0.0
+      }
+    ],
+    "low_confidence_note": null
+  },
+  "yield_context": {
+    "predicted_yield_tons_per_ha": 2.0258,
+    "baseline_yield_tons_per_ha": 25.0,
+    "yield_loss_risk_pct": 91.9,
+    "r2_score": 0.91,
+    "rmse": 0.5085,
+    "mae": 0.4058
+  },
+  "treatment_prescription": {
+    "status": "success",
+    "timestamp": "2026-11-28 14:08:23",
+    "crop": "Tomato",
+    "diagnosis": {
+      "condition": "Spider mites Two-spotted spider mite",
+      "class_name": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "health_status": "Diseased",
+      "pathogen_type": "Pest_Mite",
+      "disease_severity": "Moderate",
+      "diagnosis_confidence_pct": 99.99
+    },
+    "yield_impact": {
+      "baseline_yield_tons_per_ha": 2.0258,
+      "estimated_yield_loss_pct": 91.9,
+      "economic_urgency": "High"
+    },
+    "recommendation": {
+      "treatment_category": "Acaricide_Miticide",
+      "decision_tree_confidence_pct": 100.0,
+      "active_substance": "Abamectin (1.8% EC) / Spiromesifen",
+      "product_example": "Vertimec / Oberon",
+      "recommended_dosage": "0.5 - 0.75 L/ha",
+      "application_method": "Under-leaf targeted mist spray",
+      "pre_harvest_interval_days": 3,
+      "agronomic_instructions": "Selective miticide with translaminar activity controlling two-spotted spider mites and russet mites."
+    },
+    "environmental_advisory": {
+      "can_spray_now": false,
+      "status": "Postponed_Weather_Advisory",
+      "advisory": "APPLICATION POSTPONED: Rain wash-off risk: Rainfall is 16.0 mm (max safe: 10.0 mm) or weather is 'Sunny'. Foliar chemical will wash off before absorption.",
+      "temperature_celsius": 22.0,
+      "rainfall_mm": 16.0,
+      "weather_condition": "Sunny"
+    }
+  },
+  "llm_summary": "**Farm Status & Yield Impact**\nYour tomato crop faces severe **Two-spotted spider mite** infestation (99.99% confidence), causing a critical **91.9% projected yield loss** (**2.03 tons/ha** vs. **25.0 tons/ha** baseline).\n\n**Cross-Agent Risk Analysis**\n- Weather & Spray Check: **POSTPONE SPRAYING** immediately; **16.0 mm rainfall** exceeds the **10.0 mm maximum threshold**, risking complete chemical wash-off.\n- Biological Risk: Warm temperatures (**22.0 °C**) following rain will accelerate rapid mite reproduction and migration to adjacent host crops.\n\n**Priority Action Plan**\n1. **Immediate Step:** **HOLD CHEMICALS** until leaf canopy dries; apply **Abamectin (1.8% EC)** at **0.5–0.75 L/ha**.\n2. **Field Management:** Destroy heavily infested lower leaves to lower pest pressure and improve canopy ventilation.\n3. **Host Isolation:** Scout surrounding fields for weeds and enforce a **10-meter border buffer** against mite dispersal."
+}
