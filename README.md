@@ -242,3 +242,12 @@ The Streamlit app has 3 tabs:
 ## 👥 Authors
 
 Data Mining Project — University Academic Submission
+
+
+
+## 🖥️ Running the Interface
+
+1. Install the dependencies: `pip install -r requirements.txt`
+2. Create a `.env` file at the project root with `GOOGLE_API_KEY=your_key`
+3. Make sure the model files are present (e.g. `agents/disease_agent/model/trained_model.pth`)
+4. Launch the app: `streamlit run app.py`
