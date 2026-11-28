@@ -1,0 +1,36 @@
+{
+  "status": "success",
+  "timestamp": "2026-11-27 11:58:57",
+  "crop": "Peach",
+  "diagnosis": {
+    "condition": "Bacterial spot",
+    "class_name": "Peach___Bacterial_spot",
+    "health_status": "Diseased",
+    "pathogen_type": "Bacterial",
+    "disease_severity": "Moderate",
+    "diagnosis_confidence_pct": 99.98
+  },
+  "yield_impact": {
+    "baseline_yield_tons_per_ha": 1.9625,
+    "estimated_yield_loss_pct": 83.65,
+    "economic_urgency": "High"
+  },
+  "recommendation": {
+    "treatment_category": "Bactericide",
+    "decision_tree_confidence_pct": 100.0,
+    "active_substance": "Copper Hydroxide (53.8%) + Streptomycin Sulfate (optional where allowed)",
+    "product_example": "Kocide 3000 / Agrimycin",
+    "recommended_dosage": "1.5 - 2.0 kg/ha",
+    "application_method": "Foliar spray with low-pressure nozzle",
+    "pre_harvest_interval_days": 3,
+    "agronomic_instructions": "Protective copper-based bactericide preventing bacterial multiplication and spread in tomato/pepper crops."
+  },
+  "environmental_advisory": {
+    "can_spray_now": false,
+    "status": "Postponed_Weather_Advisory",
+    "advisory": "APPLICATION POSTPONED: Rain wash-off risk: Rainfall is 14.0 mm (max safe: 10.0 mm) or weather is 'Sunny'. Foliar chemical will wash off before absorption.",
+    "temperature_celsius": 20.0,
+    "rainfall_mm": 14.0,
+    "weather_condition": "Sunny"
+  }
+}
