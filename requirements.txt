@@ -1,0 +1,13 @@
+torch>=2.0.0
+torchvision
+torchsummary
+numpy
+pandas
+scikit-learn
+pillow
+matplotlib
+seaborn
+joblib
+streamlit
+langgraph
+google-genai
