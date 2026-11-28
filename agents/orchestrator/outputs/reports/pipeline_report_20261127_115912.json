@@ -1,0 +1,95 @@
+{
+  "timestamp": "20261127_115912",
+  "pipeline_status": "RUNNING",
+  "errors": [],
+  "inputs": {
+    "crop": "Peach",
+    "image_path": "C:\\Users\\DELL\\AppData\\Local\\Temp\\tmpjktf00vt.png",
+    "temperature_celsius": 20.0,
+    "rainfall_mm": 14.0,
+    "weather_condition": "Sunny",
+    "soil_type": "Loam",
+    "days_to_harvest": 60,
+    "baseline_yield": 12.0
+  },
+  "env_context": {
+    "crop": "Peach",
+    "temperature_celsius": 20.0,
+    "rainfall_mm": 14.0,
+    "weather_condition": "Sunny",
+    "soil_type": "Loam",
+    "days_to_harvest": 60,
+    "baseline_yield_t_ha": 12.0,
+    "validated": true
+  },
+  "disease_result": {
+    "status": "success",
+    "timestamp": "2026-11-27 11:58:56",
+    "image": "tmpjktf00vt.png",
+    "class_name": "Peach___Bacterial_spot",
+    "plant": "Peach",
+    "condition": "Bacterial spot",
+    "health_status": "Diseased",
+    "confidence_pct": 99.98,
+    "is_healthy": false,
+    "top_predictions": [
+      {
+        "class": "Peach___Bacterial_spot",
+        "confidence_pct": 99.98
+      },
+      {
+        "class": "Pepper,_bell___Bacterial_spot",
+        "confidence_pct": 0.01
+      },
+      {
+        "class": "Tomato___Septoria_leaf_spot",
+        "confidence_pct": 0.01
+      }
+    ]
+  },
+  "yield_context": {
+    "predicted_yield_tons_per_ha": 1.9625,
+    "baseline_yield_tons_per_ha": 12.0,
+    "yield_loss_risk_pct": 83.65,
+    "r2_score": 0.91,
+    "rmse": 0.5085,
+    "mae": 0.4058
+  },
+  "treatment_prescription": {
+    "status": "success",
+    "timestamp": "2026-11-27 11:58:57",
+    "crop": "Peach",
+    "diagnosis": {
+      "condition": "Bacterial spot",
+      "class_name": "Peach___Bacterial_spot",
+      "health_status": "Diseased",
+      "pathogen_type": "Bacterial",
+      "disease_severity": "Moderate",
+      "diagnosis_confidence_pct": 99.98
+    },
+    "yield_impact": {
+      "baseline_yield_tons_per_ha": 1.9625,
+      "estimated_yield_loss_pct": 83.65,
+      "economic_urgency": "High"
+    },
+    "recommendation": {
+      "treatment_category": "Bactericide",
+      "decision_tree_confidence_pct": 100.0,
+      "active_substance": "Copper Hydroxide (53.8%) + Streptomycin Sulfate (optional where allowed)",
+      "product_example": "Kocide 3000 / Agrimycin",
+      "recommended_dosage": "1.5 - 2.0 kg/ha",
+      "application_method": "Foliar spray with low-pressure nozzle",
+      "pre_harvest_interval_days": 3,
+      "agronomic_instructions": "Protective copper-based bactericide preventing bacterial multiplication and spread in tomato/pepper crops."
+    },
+    "environmental_advisory": {
+      "can_spray_now": false,
+      "status": "Postponed_Weather_Advisory",
+      "advisory": "APPLICATION POSTPONED: Rain wash-off risk: Rainfall is 14.0 mm (max safe: 10.0 mm) or weather is 'Sunny'. Foliar chemical will wash off before absorption.",
+      "temperature_celsius": 20.0,
+      "rainfall_mm": 14.0,
+      "weather_condition": "Sunny"
+    }
+  },
+  "llm_summary": "**Farm Status & Yield Impact**\n- High-confidence (**99.98%**) diagnosis confirms **Bacterial spot** in your peach orchard, threatening an **83.65% yield loss risk** with harvest crashing to **1.96 tons/ha** versus the **12.0 tons/ha** baseline.\n\n**Cross-Agent Risk Analysis**\n- Weather & Spray Check: **APPLICATION POSTPONED**: Current **14.0 mm** rainfall exceeds the **10.0 mm** safety limit, creating total chemical wash-off risk.\n- Biological Risk: Moderate **20.0 °C** temperatures accelerate pathogen dispersion to nearby susceptible stone fruit orchards and alternate hosts.\n\n**Priority Action Plan**\n1. **Immediate Step:** **HOLD SPRAY**; apply **Copper Hydroxide (53.8%)** at **1.5 - 2.0 kg/ha** once foliage dries completely.\n2. **Field Management:** Prune infected twigs and manage canopy density to optimize airflow and lower foliar humidity.\n3. **Host Isolation:** Scout adjacent Prunus crops immediately and disinfect all management equipment between orchard blocks."
+}

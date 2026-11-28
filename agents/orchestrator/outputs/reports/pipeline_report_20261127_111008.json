@@ -1,0 +1,95 @@
+{
+  "timestamp": "20261127_111008",
+  "pipeline_status": "RUNNING",
+  "errors": [],
+  "inputs": {
+    "crop": "Apple",
+    "image_path": "datasets/PlantVillage/color\\Apple___Apple_scab\\00075aa8-d81a-4184-8541-b692b78d398a___FREC_Scab 3335.JPG",
+    "temperature_celsius": 24.0,
+    "rainfall_mm": 12.0,
+    "weather_condition": "Sunny",
+    "soil_type": "Loam",
+    "days_to_harvest": 45,
+    "baseline_yield": 18.0
+  },
+  "env_context": {
+    "crop": "Apple",
+    "temperature_celsius": 24.0,
+    "rainfall_mm": 12.0,
+    "weather_condition": "Sunny",
+    "soil_type": "Loam",
+    "days_to_harvest": 45,
+    "baseline_yield_t_ha": 18.0,
+    "validated": true
+  },
+  "disease_result": {
+    "status": "success",
+    "timestamp": "2026-11-27 11:09:50",
+    "image": "00075aa8-d81a-4184-8541-b692b78d398a___FREC_Scab 3335.JPG",
+    "class_name": "Apple___Apple_scab",
+    "plant": "Apple",
+    "condition": "Apple scab",
+    "health_status": "Diseased",
+    "confidence_pct": 100.0,
+    "is_healthy": false,
+    "top_predictions": [
+      {
+        "class": "Apple___Apple_scab",
+        "confidence_pct": 100.0
+      },
+      {
+        "class": "Potato___Late_blight",
+        "confidence_pct": 0.0
+      },
+      {
+        "class": "Tomato___Late_blight",
+        "confidence_pct": 0.0
+      }
+    ]
+  },
+  "yield_context": {
+    "predicted_yield_tons_per_ha": 2.0358,
+    "baseline_yield_tons_per_ha": 18.0,
+    "yield_loss_risk_pct": 88.69,
+    "r2_score": 0.91,
+    "rmse": 0.5085,
+    "mae": 0.4058
+  },
+  "treatment_prescription": {
+    "status": "success",
+    "timestamp": "2026-11-27 11:09:51",
+    "crop": "Apple",
+    "diagnosis": {
+      "condition": "Apple scab",
+      "class_name": "Apple___Apple_scab",
+      "health_status": "Diseased",
+      "pathogen_type": "Fungal",
+      "disease_severity": "Moderate",
+      "diagnosis_confidence_pct": 100.0
+    },
+    "yield_impact": {
+      "baseline_yield_tons_per_ha": 2.0358,
+      "estimated_yield_loss_pct": 88.69,
+      "economic_urgency": "High"
+    },
+    "recommendation": {
+      "treatment_category": "Chemical_Fungicide",
+      "decision_tree_confidence_pct": 100.0,
+      "active_substance": "Mancozeb (75% WP) or Chlorothalonil",
+      "product_example": "Dithane M-45 / Bravo 500",
+      "recommended_dosage": "2.0 - 2.5 kg/ha (diluted in 500 L water/ha)",
+      "application_method": "Foliar broadcast spray ensuring full canopy coverage",
+      "pre_harvest_interval_days": 7,
+      "agronomic_instructions": "Broad-spectrum protective contact fungicide targeting early/late blights, rusts, and fungal leaf spots."
+    },
+    "environmental_advisory": {
+      "can_spray_now": false,
+      "status": "Postponed_Weather_Advisory",
+      "advisory": "APPLICATION POSTPONED: Rain wash-off risk: Rainfall is 12.0 mm (max safe: 10.0 mm) or weather is 'Sunny'. Foliar chemical will wash off before absorption.",
+      "temperature_celsius": 24.0,
+      "rainfall_mm": 12.0,
+      "weather_condition": "Sunny"
+    }
+  },
+  "llm_summary": "### 1. Situation Summary\nThe orchard is currently compromised by a high-confidence Apple Scab diagnosis, driving a severe projected harvest decline to 2.0358 tons/ha against an 18.0 tons/ha baseline. With 45 days to harvest, urgent intervention is required to mitigate an estimated 88.69% yield loss risk.\n\n### 2. Cross-Model Validation\n* **Yield vs. Disease:** An 88.69% yield loss risk agronomically aligns with severe Apple Scab, which causes foliage loss and unmarketable fruit early in the harvest window.\n* **Treatment vs. Weather:** Fungicide application is correctly flagged as unsafe. The recorded 12.0 mm rainfall exceeds the 10.0 mm max safe threshold, threatening chemical wash-off and environmental runoff.\n* **Cross-Crop Risk:** Fungal spores (*Venturia*) risk wind-driven transmission to neighboring Rosaceae family crops under high-moisture conditions.\n\n### 3. Prioritized Farmer Actions\n1. **Hold Spray Application:** Postpone applying Mancozeb (75% WP) or Chlorothalonil at 2.0–2.5 kg/ha (500 L water/ha) until rainfall drops below 10.0 mm.\n2. **Sanitize Soil & Canopy:** Clear infected leaf litter from the loam soil and prune dense canopies to improve airflow once dry.\n3. **Monitor Neighboring Plots:** Inspect adjacent Rosaceae crops for early scab lesions.\n\n### 4. Model Anomaly Check\n* **Data Conflict:** Environmental data reports a contradictory \"Sunny\" condition alongside 12.0 mm rainfall. Verify ground precipitation prior to spraying. Model confidence remains strong (Vision: 100%, Yield R²: 0.91)."
+}
