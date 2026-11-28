@@ -1,0 +1,26 @@
+{
+  "status": "success",
+  "timestamp": "2026-11-28 15:13:34",
+  "image": "0055dd26-23a7-4415-ac61-e0b44ebfaf80___RS_HL 5672.JPG",
+  "class_name": "Apple___healthy",
+  "plant": "Apple",
+  "condition": "healthy",
+  "health_status": "Healthy",
+  "confidence_pct": 99.95,
+  "is_healthy": true,
+  "top_predictions": [
+    {
+      "class": "Apple___healthy",
+      "confidence_pct": 99.95
+    },
+    {
+      "class": "Peach___healthy",
+      "confidence_pct": 0.03
+    },
+    {
+      "class": "Pepper,_bell___healthy",
+      "confidence_pct": 0.01
+    }
+  ],
+  "low_confidence_note": null
+}
