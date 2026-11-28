@@ -1,0 +1,21 @@
+{
+  "model": "CropYieldLSTM",
+  "input_dim": 24,
+  "hidden_dim": 128,
+  "num_layers": 2,
+  "dropout": 0.2,
+  "seq_len": 1,
+  "target": "Yield_tons_per_hectare",
+  "feature_cols": [
+    "Region",
+    "Soil_Type",
+    "Crop",
+    "Rainfall_mm",
+    "Temperature_Celsius",
+    "Fertilizer_Used",
+    "Irrigation_Used",
+    "Weather_Condition",
+    "Days_to_Harvest"
+  ],
+  "preprocessor": "C:\\Users\\DELL\\OneDrive\\Desktop\\DM_PROJET V2\\agents\\data_preprocessing_agent\\outputs\\metadata\\tabular_preprocessor.joblib"
+}
