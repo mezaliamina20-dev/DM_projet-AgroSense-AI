@@ -1,0 +1,44 @@
+{
+    "status": "success",
+    "model": "DecisionTreeClassifier",
+    "dataset_source": {
+        "vision_ground_truth": "C:\\Users\\DELL\\OneDrive\\Desktop\\DM_PROJET V2\\agents\\data_preprocessing_agent\\outputs\\cleaned_datasets\\PlantVillage\\test.csv",
+        "environmental_source": "C:\\Users\\DELL\\OneDrive\\Desktop\\DM_PROJET V2\\agents\\data_preprocessing_agent\\outputs\\cleaned_datasets\\Crop_Yield\\cleaned_crop_yield.csv",
+        "disease_taxonomy": "C:\\Users\\DELL\\OneDrive\\Desktop\\DM_PROJET V2\\agents\\disease_agent\\model\\label_map.json",
+        "total_records": 8143
+    },
+    "hyperparameters": {
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_split": 10,
+        "min_samples_leaf": 5
+    },
+    "features": [
+        "Pathogen_Type",
+        "Health_Status",
+        "Disease_Severity",
+        "Yield_Loss_Risk_Pct",
+        "Baseline_Yield_tons_per_ha",
+        "Temperature_Celsius",
+        "Rainfall_mm",
+        "Days_to_Harvest"
+    ],
+    "target_classes": [
+        "Acaricide_Miticide",
+        "Antiviral_Vector_Control",
+        "Bactericide",
+        "Bio_Fungicide",
+        "Chemical_Fungicide",
+        "No_Treatment"
+    ],
+    "metrics": {
+        "test_accuracy_pct": 100.0,
+        "weighted_precision_pct": 100.0,
+        "weighted_recall_pct": 100.0,
+        "weighted_f1_pct": 100.0
+    },
+    "cross_validation_5fold": {
+        "mean_accuracy_pct": 100.0,
+        "std_pct": 0.0
+    }
+}
