@@ -251,3 +251,11 @@ Data Mining Project — University Academic Submission
 2. Create a `.env` file at the project root with `GOOGLE_API_KEY=your_key`
 3. Make sure the model files are present (e.g. `agents/disease_agent/model/trained_model.pth`)
 4. Launch the app: `streamlit run app.py`
+
+
+## 👥 Team
+| Member | Contribution |
+|---|---|
+| Mezali Amina | CNN disease agent, LangGraph orchestrator, shared protocol |
+| Guennoun Hani | LSTM yield agent, Streamlit interface |
+| Azazga Ahlam | Data preprocessing agent, Decision Tree treatment agent |

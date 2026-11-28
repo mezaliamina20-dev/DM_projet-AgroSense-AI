@@ -1,0 +1,9 @@
+# CODEOWNERS
+/agents/disease_agent/ @mezaliamina20-dev
+/agents/orchestrator/ @mezaliamina20-dev
+/shared/ @mezaliamina20-dev
+/main.py @mezaliamina20-dev
+/agents/yield_agent/ @haniguennoun713
+/app.py @haniguennoun713
+/agents/data_preprocessing_agent/ @Ahlam772
+/agents/treatment_agent/ @Ahlam772
